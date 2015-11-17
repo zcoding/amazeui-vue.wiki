@@ -1,3 +1,3 @@
 # Layout
-## grid(./layout/grid)
-## column(./layout/column)
+## [grid](./layout/grid)
+## [column](./layout/column)
